@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/ResumeCreater/static/css/main.ff639b96.css",
+    "main.js": "/ResumeCreater/static/js/main.b103ccf5.js",
+    "static/media/home-logo.png": "/ResumeCreater/static/media/home-logo.3452f3793afaa0470f77.png",
+    "index.html": "/ResumeCreater/index.html",
+    "main.ff639b96.css.map": "/ResumeCreater/static/css/main.ff639b96.css.map",
+    "main.b103ccf5.js.map": "/ResumeCreater/static/js/main.b103ccf5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ff639b96.css",
+    "static/js/main.b103ccf5.js"
+  ]
+}
